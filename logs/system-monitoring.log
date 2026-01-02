@@ -1,0 +1,122 @@
+top - 13:43:41 up 20:42,  1 user,  load average: 0.00, 0.01, 0.00
+Tasks: 107 total,   1 running, 106 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :    957.3 total,    110.2 free,    379.0 used,    654.3 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.    578.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0   22548  13656   9432 S   0.0   1.4   0:03.72 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     15 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     16 root      20   0       0      0      0 S   0.0   0.0   0:00.38 ksoftir+
+     17 root      20   0       0      0      0 I   0.0   0.0   0:00.69 rcu_sch+
+     18 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp+
+     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp+
+     20 root      rt   0       0      0      0 S   0.0   0.0   0:00.45 migrati+
+     21 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_in+
+     22 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0
+     23 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmp+
+     24 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     25 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kauditd
+     26 root      20   0       0      0      0 S   0.0   0.0   0:00.01 khungta+
+     27 root      20   0       0      0      0 S   0.0   0.0   0:00.00 oom_rea+
+     29 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     30 root      20   0       0      0      0 S   0.0   0.0   0:02.94 kcompac+
+     31 root      25   5       0      0      0 S   0.0   0.0   0:00.00 ksmd
+     32 root      39  19       0      0      0 S   0.0   0.0   0:00.00 khugepa+
+     33 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     34 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     35 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     36 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 irq/9-a+
+     37 root      20   0       0      0      0 S   0.0   0.0   0:00.00 xen-bal+
+     38 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     39 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     40 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     41 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     42 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     43 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     44 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 watchdo+
+     45 root       0 -20       0      0      0 I   0.0   0.0   0:00.33 kworker+
+     46 root      20   0       0      0      0 S   0.0   0.0   0:00.39 kswapd0
+     47 root      20   0       0      0      0 S   0.0   0.0   0:00.00 ecryptf+
+     48 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     49 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     50 root      20   0       0      0      0 S   0.0   0.0   0:00.00 xenbus
+     51 root      20   0       0      0      0 S   0.0   0.0   0:00.00 xenwatch
+     52 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     53 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     54 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     55 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     56 root      20   0       0      0      0 S   0.0   0.0   0:00.00 scsi_eh+
+     57 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     58 root      20   0       0      0      0 S   0.0   0.0   0:00.00 scsi_eh+
+     59 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     62 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     63 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     70 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     73 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     86 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     87 root      20   0       0      0      0 S   0.0   0.0   0:00.31 jbd2/xv+
+     88 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    127 root      19  -1   50504  15116  14092 S   0.0   1.5   0:00.96 systemd+
+    147 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    150 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    185 root      rt   0  288952  27152   8720 S   0.0   2.8   0:05.13 multipa+
+    197 root      20   0   26480   8296   5096 S   0.0   0.8   0:00.32 systemd+
+    210 root      -2   0       0      0      0 S   0.0   0.0   0:00.00 psimon
+    257 root      20   0       0      0      0 S   0.0   0.0   0:00.00 jbd2/xv+
+    258 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    309 systemd+  20   0   21588  12804  10500 S   0.0   1.3   0:00.18 systemd+
+    331 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+    509 systemd+  20   0   22408   9768   8616 S   0.0   1.0   0:00.12 systemd+
+    571 root      20   0    2720   1868   1740 S   0.0   0.2   0:00.00 acpid
+    575 root      20   0    7224   2736   2480 S   0.0   0.3   0:00.13 cron
+    576 message+  20   0    9904   5696   4672 S   0.0   0.6   0:00.56 dbus-da+
+    581 root      20   0   32420  20812  10572 S   0.0   2.1   0:00.08 network+
+    584 polkitd   20   0  383704   9732   7404 S   0.0   1.0   0:01.00 polkitd
+    604 root      20   0   18160   8808   7784 S   0.0   0.9   0:00.24 systemd+
+    611 root      20   0  468824  12652  10604 S   0.0   1.3   0:00.90 udisksd
+    707 _chrony   20   0   19400   3752   3028 S   0.0   0.4   0:01.60 chronyd
+    708 syslog    20   0  222508   6048   4512 S   0.0   0.6   0:00.18 rsyslogd
+    709 _chrony   20   0   11072   2260   1764 S   0.0   0.2   0:00.00 chronyd
+    770 root      20   0    6148   2140   2012 S   0.0   0.2   0:00.00 agetty
+    781 root      20   0  110020  22912  13568 S   0.0   2.3   0:00.08 unatten+
+    800 root      20   0  391876  12448  10656 S   0.0   1.3   0:00.06 ModemMa+
+    804 root      20   0    6104   1940   1812 S   0.0   0.2   0:00.02 agetty
+   1003 root      20   0   12020   7932   6908 S   0.0   0.8   0:00.18 sshd
+   1459 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+   3641 root      20   0 1849364  38832  25236 S   0.0   4.0   0:03.06 snapd
+   3999 root      20   0 1682888  19652  11276 S   0.0   2.0   0:02.01 amazon-+
+  14751 root      20   0       0      0      0 I   0.0   0.0   0:00.06 kworker+
+  14754 root      20   0       0      0      0 I   0.0   0.0   0:00.16 kworker+
+  14795 root      20   0       0      0      0 I   0.0   0.0   0:00.02 kworker+
+  14814 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+  14823 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+  14838 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+  14967 root      20   0       0      0      0 I   0.0   0.0   0:00.01 kworker+
+  15273 root      20   0   14708  10440   8776 S   0.0   1.1   0:00.01 sshd
+  15574 root      -2   0       0      0      0 S   0.0   0.0   0:00.00 psimon
+  15576 ubuntu    20   0   20204  11320   9400 S   0.0   1.2   0:00.06 systemd
+  15577 ubuntu    20   0   21148   3568   1844 S   0.0   0.4   0:00.00 (sd-pam)
+  15685 ubuntu    20   0   14964   6992   5040 S   0.0   0.7   0:00.03 sshd
+  15686 ubuntu    20   0    9056   5264   3600 S   0.0   0.5   0:00.03 bash
+  15709 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+  15710 root      20   0       0      0      0 I   0.0   0.0   0:00.00 kworker+
+  15716 ubuntu    20   0   12360   5328   3280 R   0.0   0.5   0:00.00 top
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       6.8G  2.3G  4.5G  35% /
+tmpfs           479M     0  479M   0% /dev/shm
+tmpfs           192M  892K  191M   1% /run
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/xvda16     881M  155M  665M  19% /boot
+/dev/xvda15     105M  6.2M   99M   6% /boot/efi
+tmpfs            96M   12K   96M   1% /run/user/1000
